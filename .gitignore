@@ -1,0 +1,63 @@
+# 忽略Keil编译输出目录
+Objects/
+Listings/
+DebugConfig/
+RTE/
+
+# 忽略编译中间文件
+*.o
+*.d
+*.crf
+*.dep
+*.axf
+*.hex
+*.bin
+*.elf
+*.map
+*.lst
+*.i
+*.sct
+*.lnp
+*.iex
+*.htm
+*.build_log.htm
+*.scvd
+
+# 忽略Keil用户特定设置（每个开发者不同）
+*.uvguix.*
+*.uvoptx
+*.uvoptx.bak
+*.uvprojx.bak
+
+# 忽略CubeMX临时文件
+# ! 表示「不忽略」，优先级高于前面的忽略规则
+!*.ioc
+.mxproject
+*.ioc.bak
+
+# 忽略编辑器备份文件
+*~
+*.bak
+*.swp
+*.swo
+
+# 忽略操作系统特定文件
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 忽略版本控制目录（如果存在）
+.settings/
+.cproject/
+.project/
+
+# 忽略调试日志
+*.log
+
+# 如果你想保留Drivers目录（HAL库和CMSIS），可以不移除它。
+# 如果希望完全由.ioc文件重新生成，可以取消下面两行的注释
+# Drivers/
+# Middlewares/
+
+# 如果你使用了外部包管理器或第三方库，也可以根据需要添加忽略规则
+# libs/
